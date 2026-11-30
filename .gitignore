@@ -1,0 +1,14 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Raw and processed datasets
+data/*.dta
+data/*.csv
+
+# Temporary files
+.DS_Store
+.vscode/
